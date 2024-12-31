@@ -1,0 +1,1 @@
+Make sure that you use oracle jre because openjre will complain about missing stuff
